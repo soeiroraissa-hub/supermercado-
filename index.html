@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Supermercado DaGente - A experiência definitiva em alimentos frescos, açougue premium e entregas ultrarrápidas.">
+    <title>DaGente — O Supermercado do Futuro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="logo">
+                <span class="logo__mark">DG</span>
+                <span class="logo__text">DaGente</span>
+            </a>
+
+            <nav class="nav">
+                <a href="#inicio" class="nav__link active">Início</a>
+                <a href="#ofertas" class="nav__link">Ofertas</a>
+                <a href="#categorias" class="nav__link">Categorias</a>
+                <a href="#beneficios" class="nav__link">Diferenciais</a>
+                <a href="#dashboard" class="nav__link">Minha Conta</a>
+            </nav>
+
+            <div class="header__actions">
+                <div id="user-header-state" class="header-user-state">
+                    <a href="#dashboard" class="header-user-link">Entrar / Cadastrar</a>
+                </div>
+                <button id="open-cart-btn" aria-label="Abrir carrinho" class="btn-cart-open">
+                    🛒 <span id="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Abrir menu mobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero__glow hero__glow--1"></div>
+            <div class="hero__glow hero__glow--2"></div>
+            
+            <div class="hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <span class="hero__badge-dot"></span>
+                        <span>Nova Experiência Digital • Entrega em 30 min</span>
+                    </div>
+                    
+                    <h1 class="hero__title">
+                        Alimentação de alta performance na porta da sua casa.
+                    </h1>
+                    
+                    <p class="hero__subtitle">
+                        Esqueça os mercados tradicionais. Selecionamos rigorosamente produtores locais, cortes nobres e itens orgânicos para redefinir o seu padrão de consumo diário.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#ofertas" class="btn btn--primary">Explorar Ofertas</a>
+                        <a href="#categorias" class="btn btn--outline">Conhecer Setores</a>
+                    </div>
+
+                    <div class="hero__metrics">
+                        <div class="hero__metric">
+                            <span class="hero__metric-value">15 min</span>
+                            <span class="hero__metric-label">Média de entrega</span>
+                        </div>
+                        <div class="hero__metric">
+                            <span class="hero__metric-value">100%</span>
+                            <span class="hero__metric-label">Frescor garantido</span>
+                        </div>
+                        <div class="hero__metric">
+                            <span class="hero__metric-value">4.9★</span>
+                            <span class="hero__metric-label">Avaliação geral</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <div class="hero__image-card">
+                        <img src="images/hero-banner.jpg" alt="Seleção de produtos frescos DaGente" class="hero__main-img">
+                        <div class="hero__floating-badge">
+                            <span class="hero__floating-icon">🌱</span>
+                            <div>
+                                <span class="hero__floating-title">100% Orgânico</span>
+                                <span class="hero__floating-desc">Direto do produtor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="beneficios" class="section benefits-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Padrão Inigualável</span>
+                    <h2 class="section-title">Por que escolher o DaGente?</h2>
+                    <p class="section-subtitle">Construído desde a base para oferecer excelência em cada detalhe da sua rotina.</p>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-card__icon">🚚</div>
+                        <h3 class="benefit-card__title">Entrega Ultrarrápida</h3>
+                        <p class="benefit-card__desc">Sua compra na sua porta em minutos, mantendo a temperatura e integridade dos itens.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-card__icon">🥩</div>
+                        <h3 class="benefit-card__title">Açougue Premium</h3>
+                        <p class="benefit-card__desc">Cortes nobres selecionados por especialistas e embalados a vácuo com máximo rigor.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-card__icon">🥖</div>
+                        <h3 class="benefit-card__title">Padaria Artesanal</h3>
+                        <p class="benefit-card__desc">Pães de fermentação natural saindo do forno várias vezes ao dia para você.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-card__icon">🥬</div>
+                        <h3 class="benefit-card__title">Hortifruti Fresco</h3>
+                        <p class="benefit-card__desc">Frutas e vegetais colhidos no ponto ideal, direto de produtores parceiros selecionados.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-card__icon">💳</div>
+                        <h3 class="benefit-card__title">Pagamento Facilitado</h3>
+                        <p class="benefit-card__desc">Transações seguras com PIX instantâneo, carteiras digitais e cartões tokenizados.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-card__icon">❤️</div>
+                        <h3 class="benefit-card__title">Atendimento Humano</h3>
+                        <p class="benefit-card__desc">Suporte dedicado via chat e WhatsApp prontos para resolver qualquer necessidade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ofertas" class="section offers-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Seleção da Semana</span>
+                    <h2 class="section-title">Ofertas em Destaque</h2>
+                    <p class="section-subtitle">Exclusividades e preços calibrados para a sua economia inteligente.</p>
+                </div>
+                
+                <div class="products-grid">
+                    <article class="product-card">
+                        <div class="product-card__media">
+                            <span class="product-card__badge">Mais Vendido</span>
+                            <img src="images/produto-maca.jpg" alt="Maçã Gala Selecionada" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <span class="product-card__category">Hortifruti • 1kg</span>
+                            <h3 class="product-card__title">Maçã Gala Selecionada Premium</h3>
+                            <div class="product-card__pricing">
+                                <span class="product-card__price-promo">R$ 7,49</span>
+                            </div>
+                            <button class="btn btn--primary btn-buy-whatsapp">Pedir no WhatsApp</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__media">
+                            <span class="product-card__badge product-card__badge--hot">Noble Cut</span>
+                            <img src="images/produto-picanha.jpg" alt="Picanha Bovina Premium" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <span class="product-card__category">Açougue • 1kg</span>
+                            <h3 class="product-card__title">Picanha Bovina Selecionada</h3>
+                            <div class="product-card__pricing">
+                                <span class="product-card__price-promo">R$ 64,90</span>
+                            </div>
+                            <button class="btn btn--primary btn-buy-whatsapp">Pedir no WhatsApp</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__media">
+                            <span class="product-card__badge">Artesanal</span>
+                            <img src="images/produto-pao.jpg" alt="Pão Francês Crocante" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <span class="product-card__category">Padaria • 1kg</span>
+                            <h3 class="product-card__title">Pão Francês Crocante do Dia</h3>
+                            <div class="product-card__pricing">
+                                <span class="product-card__price-promo">R$ 13,90</span>
+                            </div>
+                            <button class="btn btn--primary btn-buy-whatsapp">Pedir no WhatsApp</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__media">
+                            <span class="product-card__badge">Essencial</span>
+                            <img src="images/produto-leite.jpg" alt="Leite Integral" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <span class="product-card__category">Laticínios • 1L</span>
+                            <h3 class="product-card__title">Leite Integral Especial Tipo A</h3>
+                            <div class="product-card__pricing">
+                                <span class="product-card__price-promo">R$ 4,99</span>
+                            </div>
+                            <button class="btn btn--primary btn-buy-whatsapp">Pedir no WhatsApp</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias" class="section categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Navegue por Setores</span>
+                    <h2 class="section-title">Explore nossos departamentos</h2>
+                    <p class="section-subtitle">Ambientes climatizados e organizados para uma experiência de compra fluida.</p>
+                </div>
+
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-card__bg" style="background-image: url('images/cat-hortifruti.jpg');"></div>
+                        <div class="category-card__content">
+                            <span class="category-card__tag">Fresco</span>
+                            <h3 class="category-card__title">Hortifruti</h3>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-card__bg" style="background-image: url('images/cat-acougue.jpg');"></div>
+                        <div class="category-card__content">
+                            <span class="category-card__tag">Seleção</span>
+                            <h3 class="category-card__title">Açougue & Peixaria</h3>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-card__bg" style="background-image: url('images/cat-padaria.jpg');"></div>
+                        <div class="category-card__content">
+                            <span class="category-card__tag">Forno Próprio</span>
+                            <h3 class="category-card__title">Padaria & Confeitaria</h3>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-card__bg" style="background-image: url('images/cat-adega.jpg');"></div>
+                        <div class="category-card__content">
+                            <span class="category-card__tag">Importados</span>
+                            <h3 class="category-card__title">Bebidas & Adega</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="section dashboard-section">
+            <div class="container">
+                <div class="dashboard-wrapper">
+                    <div class="dashboard-info">
+                        <span class="section-tag">Clube DaGente</span>
+                        <h2 class="section-title">Seu painel exclusivo de benefícios</h2>
+                        <p class="section-subtitle">Cadastre-se agora para acumular pontos de fidelidade, resgatar cupons secretos e gerenciar todo o seu histórico de pedidos instantaneamente.</p>
+                        <div class="dashboard-perks">
+                            <div class="dashboard-perk">✓ Cashbacks semanais em compras</div>
+                            <div class="dashboard-perk">✓ Frete grátis em pedidos selecionados</div>
+                            <div class="dashboard-perk">✓ Acesso antecipado a ofertas relâmpago</div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-content-area">
+                        <div id="user-guest-view" class="dashboard-form-box">
+                            <h3>Faça seu Cadastro</h3>
+                            <form id="user-register-form">
+                                <div class="form-group">
+                                    <label for="reg-name">Nome Completo</label>
+                                    <input type="text" id="reg-name" placeholder="Ex: Ana Silva" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-email">E-mail Principal</label>
+                                    <input type="email" id="reg-email" placeholder="seu@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-phone">WhatsApp com DDD</label>
+                                    <input type="tel" id="reg-phone" placeholder="(11) 99999-9999" required>
+                                </div>
+                                <button type="submit" class="btn btn--primary" style="width: 100%;">Concluir Cadastro</button>
+                            </form>
+                            <div id="register-message"></div>
+                        </div>
+
+                        <div id="user-dashboard-view" class="dashboard-box" style="display: none;">
+                            <div class="dashboard-user-header">
+                                <div>
+                                    <h3 id="dash-user-name">Nome do Cliente</h3>
+                                    <p id="dash-user-email">email@provedor.com • (11) 99999-9999</p>
+                                </div>
+                                <button id="logout-btn" class="btn btn--outline btn--sm">Sair / Alterar Conta</button>
+                            </div>
+                            
+                            <div class="dashboard-stats-card">
+                                <div class="stat-item">
+                                    <span class="stat-value" id="dash-orders-count">0</span>
+                                    <span class="stat-label">Pedidos Realizados</span>
+                                </div>
+                            </div>
+
+                            <div class="dashboard-orders-history">
+                                <h4>Histórico de Pedidos</h4>
+                                <div id="orders-history-list" class="orders-history-list">
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section about-section">
+            <div class="container about-container">
+                <div class="about-content">
+                    <span class="section-tag">Nossa Trajetória</span>
+                    <h2 class="section-title">Compromisso absoluto com a sua mesa e sua família</h2>
+                    <p class="about-text">
+                        Nascemos com a premissa de que ir ao supermercado ou pedir mantimentos deveria ser uma experiência prazerosa, transparente e livre de atritos. Unimos tecnologia de ponta com o calor humano de um atendimento dedicado.
+                    </p>
+                    <div class="about-stats-grid">
+                        <div class="about-stat">
+                            <strong>15.000+</strong>
+                            <span>Famílias atendidas</span>
+                        </div>
+                        <div class="about-stat">
+                            <strong>99.8%</strong>
+                            <span>Entregas no prazo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-media">
+                    <img src="images/sobre-loja.jpg" alt="Interior moderno do supermercado DaGente" class="about-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="container cta-banner__container">
+                <div class="cta-banner__content">
+                    <span class="section-tag section-tag--light">Pronto para começar?</span>
+                    <h2 class="cta-banner__title">Faça sua lista de compras agora mesmo pelo WhatsApp</h2>
+                    <p class="cta-banner__desc">Atendimento ágil, humano e com separação milimétrica dos seus produtos favoritos.</p>
+                </div>
+                <div class="cta-banner__actions">
+                    <button class="btn btn--primary btn--lg btn-buy-whatsapp">Falar com Atendente 📱</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal__content">
+            <div class="cart-modal__header">
+                <h3>Seu Carrinho</h3>
+                <button id="close-cart-btn" class="cart-modal__close" aria-label="Fechar carrinho">✕</button>
+            </div>
+            <div id="cart-items" class="cart-modal__items">
+                </div>
+            <div class="cart-modal__footer">
+                <div class="cart-modal__total-row">
+                    <span>Total:</span>
+                    <strong id="cart-total">R$ 0,00</strong>
+                </div>
+                <button id="checkout-whatsapp-btn" class="btn btn--primary" style="width: 100%;">Finalizar Pedido no WhatsApp 📱</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="#" class="logo footer__logo">
+                        <span class="logo__mark">DG</span>
+                        <span class="logo__text">DaGente</span>
+                    </a>
+                    <p class="footer__brand-desc">O padrão definitivo em supermercados digitais. Qualidade extrema, frescor e economia inteligente.</p>
+                    <div class="footer__socials">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="WhatsApp">WA</a>
+                    </div>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Navegação</h4>
+                    <ul class="footer__links">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#ofertas">Ofertas da Semana</a></li>
+                        <li><a href="#categorias">Departamentos</a></li>
+                        <li><a href="#beneficios">Diferenciais</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Departamentos</h4>
+                    <ul class="footer__links">
+                        <li><a href="#categorias">Hortifruti Fresco</a></li>
+                        <li><a href="#categorias">Açougue Premium</a></li>
+                        <li><a href="#categorias">Padaria Artesanal</a></li>
+                        <li><a href="#categorias">Adega de Vinhos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4>Localização & Contato</h4>
+                    <p class="footer__contact-info">Av. Paulista, 1000 — São Paulo/SP<br>Atendimento diário: 07h às 22h</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
